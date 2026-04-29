@@ -4,6 +4,12 @@ using BankingSystem.Core.Models;
 
 namespace BankingSystem.Core.Repositories;
 
+/// <summary>
+
+/// Auto-generated documentation for the Repository <c>InMemoryHoldRepository</c>.
+
+/// </summary>
+
 public class InMemoryHoldRepository : IHoldRepository
 {
     private readonly List<Hold> _holds = new();
@@ -18,6 +24,12 @@ public class InMemoryHoldRepository : IHoldRepository
         }
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetActiveHoldsByAccountIdAsync</c>.
+
+    /// </summary>
+
     public Task<IEnumerable<Hold>> GetActiveHoldsByAccountIdAsync(Guid accountId)
     {
         lock (_lock)
@@ -29,6 +41,12 @@ public class InMemoryHoldRepository : IHoldRepository
             return Task.FromResult<IEnumerable<Hold>>(holds);
         }
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>CreateAsync</c>.
+
+    /// </summary>
 
     public Task<Hold> CreateAsync(Hold hold)
     {

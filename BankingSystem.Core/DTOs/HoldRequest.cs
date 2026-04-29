@@ -1,5 +1,11 @@
 namespace BankingSystem.Core.DTOs;
 
+/// <summary>
+
+/// Auto-generated documentation for the General <c>HoldRequest</c>.
+
+/// </summary>
+
 public class HoldRequest
 {
     public decimal Amount { get; set; }

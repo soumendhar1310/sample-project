@@ -2,6 +2,12 @@ using BankingSystem.Core.Enums;
 
 namespace BankingSystem.Core.Models;
 
+/// <summary>
+
+/// Auto-generated documentation for the General <c>Account</c>.
+
+/// </summary>
+
 public class Account
 {
     public Guid Id { get; set; }

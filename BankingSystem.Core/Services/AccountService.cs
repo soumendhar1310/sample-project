@@ -5,6 +5,12 @@ using BankingSystem.Core.Models;
 
 namespace BankingSystem.Core.Services;
 
+/// <summary>
+
+/// Auto-generated documentation for the Service <c>AccountService</c>.
+
+/// </summary>
+
 public class AccountService : IAccountService
 {
     private readonly IAccountRepository _accountRepository;
@@ -20,6 +26,12 @@ public class AccountService : IAccountService
         _transactionRepository = transactionRepository;
         _holdRepository = holdRepository;
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>CreateAccountAsync</c>.
+
+    /// </summary>
 
     public async Task<AccountResponse> CreateAccountAsync(CreateAccountRequest request)
     {
@@ -46,11 +58,23 @@ public class AccountService : IAccountService
         return MapToResponse(createdAccount);
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetAccountAsync</c>.
+
+    /// </summary>
+
     public async Task<AccountResponse?> GetAccountAsync(Guid id)
     {
         var account = await _accountRepository.GetByIdAsync(id);
         return account != null ? MapToResponse(account) : null;
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetAccountByNumberAsync</c>.
+
+    /// </summary>
 
     public async Task<AccountResponse?> GetAccountByNumberAsync(string accountNumber)
     {
@@ -58,11 +82,23 @@ public class AccountService : IAccountService
         return account != null ? MapToResponse(account) : null;
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetAllAccountsAsync</c>.
+
+    /// </summary>
+
     public async Task<IEnumerable<AccountResponse>> GetAllAccountsAsync()
     {
         var accounts = await _accountRepository.GetAllAsync();
         return accounts.Select(MapToResponse);
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>DepositAsync</c>.
+
+    /// </summary>
 
     public async Task<AccountResponse> DepositAsync(Guid accountId, DepositRequest request)
     {
@@ -82,6 +118,12 @@ public class AccountService : IAccountService
 
         return MapToResponse(account);
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>WithdrawAsync</c>.
+
+    /// </summary>
 
     public async Task<AccountResponse> WithdrawAsync(Guid accountId, WithdrawalRequest request)
     {
@@ -104,6 +146,12 @@ public class AccountService : IAccountService
 
         return MapToResponse(account);
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>TransferAsync</c>.
+
+    /// </summary>
 
     public async Task<AccountResponse> TransferAsync(Guid fromAccountId, TransferRequest request)
     {
@@ -145,6 +193,12 @@ public class AccountService : IAccountService
         return MapToResponse(fromAccount);
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>PlaceHoldAsync</c>.
+
+    /// </summary>
+
     public async Task<Hold> PlaceHoldAsync(Guid accountId, HoldRequest request)
     {
         var account = await _accountRepository.GetByIdAsync(accountId)
@@ -178,6 +232,12 @@ public class AccountService : IAccountService
         return hold;
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>ReleaseHoldAsync</c>.
+
+    /// </summary>
+
     public async Task<Hold> ReleaseHoldAsync(Guid accountId, Guid holdId)
     {
         var account = await _accountRepository.GetByIdAsync(accountId)
@@ -205,6 +265,12 @@ public class AccountService : IAccountService
 
         return hold;
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetTransactionsAsync</c>.
+
+    /// </summary>
 
     public async Task<IEnumerable<Transaction>> GetTransactionsAsync(Guid accountId)
     {

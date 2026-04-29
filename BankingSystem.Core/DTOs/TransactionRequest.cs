@@ -1,5 +1,11 @@
 namespace BankingSystem.Core.DTOs;
 
+/// <summary>
+
+/// Auto-generated documentation for the General <c>TransactionRequest</c>.
+
+/// </summary>
+
 public class TransactionRequest
 {
     public decimal Amount { get; set; }

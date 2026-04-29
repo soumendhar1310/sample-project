@@ -3,6 +3,12 @@ using BankingSystem.Core.Models;
 
 namespace BankingSystem.Core.Repositories;
 
+/// <summary>
+
+/// Auto-generated documentation for the Repository <c>InMemoryAccountRepository</c>.
+
+/// </summary>
+
 public class InMemoryAccountRepository : IAccountRepository
 {
     private readonly List<Account> _accounts = new();
@@ -17,6 +23,12 @@ public class InMemoryAccountRepository : IAccountRepository
         }
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetByAccountNumberAsync</c>.
+
+    /// </summary>
+
     public Task<Account?> GetByAccountNumberAsync(string accountNumber)
     {
         lock (_lock)
@@ -25,6 +37,12 @@ public class InMemoryAccountRepository : IAccountRepository
             return Task.FromResult(account);
         }
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetAllAsync</c>.
+
+    /// </summary>
 
     public Task<IEnumerable<Account>> GetAllAsync()
     {
@@ -43,6 +61,12 @@ public class InMemoryAccountRepository : IAccountRepository
         }
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>UpdateAsync</c>.
+
+    /// </summary>
+
     public Task<Account> UpdateAsync(Account account)
     {
         lock (_lock)
@@ -56,6 +80,12 @@ public class InMemoryAccountRepository : IAccountRepository
             return Task.FromResult(account);
         }
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>DeleteAsync</c>.
+
+    /// </summary>
 
     public Task<bool> DeleteAsync(Guid id)
     {
