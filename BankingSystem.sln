@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingSystem.Api", "Bankin
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingSystem.Core", "BankingSystem.Core\BankingSystem.Core.csproj", "{373BEBC8-BA37-4EF0-ADB2-2F8B48BC6759}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingSystem.Tests", "BankingSystem.Tests\BankingSystem.Tests.csproj", "{8A5E778F-16B4-4D74-9A8F-6EF5D9A23F11}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{373BEBC8-BA37-4EF0-ADB2-2F8B48BC6759}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{373BEBC8-BA37-4EF0-ADB2-2F8B48BC6759}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{373BEBC8-BA37-4EF0-ADB2-2F8B48BC6759}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A5E778F-16B4-4D74-9A8F-6EF5D9A23F11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A5E778F-16B4-4D74-9A8F-6EF5D9A23F11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A5E778F-16B4-4D74-9A8F-6EF5D9A23F11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A5E778F-16B4-4D74-9A8F-6EF5D9A23F11}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
