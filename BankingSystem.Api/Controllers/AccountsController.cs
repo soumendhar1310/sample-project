@@ -6,6 +6,9 @@ namespace BankingSystem.Api.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
+/// <summary>
+/// Auto-generated documentation for the Controller <c>AccountsController</c>.
+/// </summary>
 public class AccountsController : ControllerBase
 {
     private readonly IAccountService _accountService;
@@ -18,6 +21,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpPost]
+    /// <summary>
+    /// Auto-generated documentation for <c>CreateAccount</c>.
+    /// </summary>
     public async Task<ActionResult<AccountResponse>> CreateAccount([FromBody] CreateAccountRequest request)
     {
         try
@@ -33,6 +39,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpGet("{id}")]
+    /// <summary>
+    /// Auto-generated documentation for <c>GetAccount</c>.
+    /// </summary>
     public async Task<ActionResult<AccountResponse>> GetAccount(Guid id)
     {
         try
@@ -51,6 +60,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpGet("number/{accountNumber}")]
+    /// <summary>
+    /// Auto-generated documentation for <c>GetAccountByNumber</c>.
+    /// </summary>
     public async Task<ActionResult<AccountResponse>> GetAccountByNumber(string accountNumber)
     {
         try
@@ -69,6 +81,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpGet]
+    /// <summary>
+    /// Auto-generated documentation for <c>GetAllAccounts</c>.
+    /// </summary>
     public async Task<ActionResult<IEnumerable<AccountResponse>>> GetAllAccounts()
     {
         try
@@ -84,6 +99,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpPost("{id}/deposit")]
+    /// <summary>
+    /// Auto-generated documentation for <c>Deposit</c>.
+    /// </summary>
     public async Task<ActionResult<AccountResponse>> Deposit(Guid id, [FromBody] DepositRequest request)
     {
         try
@@ -103,6 +121,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpPost("{id}/withdraw")]
+    /// <summary>
+    /// Auto-generated documentation for <c>Withdraw</c>.
+    /// </summary>
     public async Task<ActionResult<AccountResponse>> Withdraw(Guid id, [FromBody] WithdrawalRequest request)
     {
         try
@@ -122,6 +143,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpPost("{id}/transfer")]
+    /// <summary>
+    /// Auto-generated documentation for <c>Transfer</c>.
+    /// </summary>
     public async Task<ActionResult<AccountResponse>> Transfer(Guid id, [FromBody] TransferRequest request)
     {
         try
@@ -141,6 +165,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpPost("{id}/holds")]
+    /// <summary>
+    /// Auto-generated documentation for <c>PlaceHold</c>.
+    /// </summary>
     public async Task<ActionResult> PlaceHold(Guid id, [FromBody] HoldRequest request)
     {
         try
@@ -160,6 +187,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpPost("{id}/holds/{holdId}/release")]
+    /// <summary>
+    /// Auto-generated documentation for <c>ReleaseHold</c>.
+    /// </summary>
     public async Task<ActionResult> ReleaseHold(Guid id, Guid holdId)
     {
         try
@@ -179,6 +209,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpGet("{id}/transactions")]
+    /// <summary>
+    /// Auto-generated documentation for <c>GetTransactions</c>.
+    /// </summary>
     public async Task<ActionResult> GetTransactions(Guid id)
     {
         try
@@ -194,6 +227,9 @@ public class AccountsController : ControllerBase
     }
 
     [HttpGet("{id}/holds")]
+    /// <summary>
+    /// Auto-generated documentation for <c>GetActiveHolds</c>.
+    /// </summary>
     public async Task<ActionResult> GetActiveHolds(Guid id)
     {
         try

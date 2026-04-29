@@ -3,6 +3,12 @@ using BankingSystem.Core.Models;
 
 namespace BankingSystem.Core.Repositories;
 
+/// <summary>
+
+/// Auto-generated documentation for the Repository <c>InMemoryTransactionRepository</c>.
+
+/// </summary>
+
 public class InMemoryTransactionRepository : ITransactionRepository
 {
     private readonly List<Transaction> _transactions = new();
@@ -17,6 +23,12 @@ public class InMemoryTransactionRepository : ITransactionRepository
         }
     }
 
+    /// <summary>
+
+    /// Auto-generated documentation for <c>GetByAccountIdAsync</c>.
+
+    /// </summary>
+
     public Task<IEnumerable<Transaction>> GetByAccountIdAsync(Guid accountId)
     {
         lock (_lock)
@@ -28,6 +40,12 @@ public class InMemoryTransactionRepository : ITransactionRepository
             return Task.FromResult<IEnumerable<Transaction>>(transactions);
         }
     }
+
+    /// <summary>
+
+    /// Auto-generated documentation for <c>CreateAsync</c>.
+
+    /// </summary>
 
     public Task<Transaction> CreateAsync(Transaction transaction)
     {

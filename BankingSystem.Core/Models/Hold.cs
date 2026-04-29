@@ -2,6 +2,12 @@ using BankingSystem.Core.Enums;
 
 namespace BankingSystem.Core.Models;
 
+/// <summary>
+
+/// Auto-generated documentation for the General <c>Hold</c>.
+
+/// </summary>
+
 public class Hold
 {
     public Guid Id { get; set; }
